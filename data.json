@@ -1,0 +1,37 @@
+{
+  "couple": {
+    "groom": "Raka Pratama",
+    "bride": "Alya Putri",
+    "groomParents": "Putra dari Bapak ... & Ibu ...",
+    "brideParents": "Putri dari Bapak ... & Ibu ..."
+  },
+  "event": {
+    "date": "2027-06-20",
+    "time": "10:00 WIB - selesai",
+    "venue": "Gedung Pernikahan",
+    "address": "Alamat lengkap lokasi acara",
+    "maps": "https://maps.google.com",
+    "quote": "Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan pasangan-pasangan untukmu.",
+    "quoteSource": "QS. Ar-Rum: 21"
+  },
+  "story": {
+    "title": "Our Journey",
+    "text": "Setiap pertemuan memiliki cerita. Kami dipertemukan, saling mengenal, dan memutuskan untuk melangkah bersama dalam ikatan suci pernikahan."
+  },
+  "gift": {
+    "bank": "BCA",
+    "account": "0000000000",
+    "holder": "Nama Penerima",
+    "address": "Alamat pengiriman hadiah"
+  },
+  "photos": {
+    "cover": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1600&q=85",
+    "couple": "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1200&q=85",
+    "groom": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=85",
+    "bride": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=85",
+    "gallery1": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=85",
+    "gallery2": "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=85",
+    "gallery3": "https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=900&q=85",
+    "gallery4": "https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=900&q=85"
+  }
+}
