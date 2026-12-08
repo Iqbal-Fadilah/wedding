@@ -1,0 +1,8 @@
+Options -Indexes
+<FilesMatch "^(data\.json|wishes\.json|admin_auth\.php|config\.php)$">
+  Require all denied
+</FilesMatch>
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^uploads/.*\.php$ - [F,L,NC]
+</IfModule>
